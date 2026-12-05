@@ -18,3 +18,7 @@
 - 効果音（SE）：効果音ラボ様
 - 3Dモデル / アニメーション：Mixamo (Adobe)
 - フォント：Noto Sans JP
+
+## プレイ動画
+実際のゲーム画面や演出（BGMの加速・色の変化・ギミック等）は、以下の動画よりご覧いただけます。
+- [ULTRA DODGE プレイ動画（YouTube）](https://youtu.be/QGZPzK1xL7c)
